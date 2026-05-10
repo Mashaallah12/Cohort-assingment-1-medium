@@ -18,6 +18,10 @@ The main goal of this assignment was to improve:
 * HTML5
 * CSS3
 
+## 📷 Layout Preview
+
+![Assignment Preview](screensort.png)
+
 ## ✨ Features
 
 * Responsive Design
